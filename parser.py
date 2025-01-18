@@ -103,6 +103,9 @@ markdown_text += """
  
 * advanced java
 
+### CONTACT
+- Email: 
+
 
 <br><br>
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=kbsserver)](https://solved.ac/kbsserver/)
