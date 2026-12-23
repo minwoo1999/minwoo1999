@@ -153,8 +153,6 @@ markdown_text += """
  
 * advanced java
 
-### CONTACT
-- Email: 
 
 
 <br><br>
