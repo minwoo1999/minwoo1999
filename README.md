@@ -37,6 +37,7 @@ I strive to deeply understand both technology and product context to build meani
 
 ## 📜 Certificates & Tests
 
+- **(Nov 2026)** AWS Certified Solutions Architect – Professional – *Amazon Web Services* – ✅ Pass  
 - **(Apr 2025)** AWS Certified Solutions Architect – Associate – *Amazon Web Services* – ✅ Pass  
 - **(Apr 2025)** Engineer Information Processing – *QNet (HRDK)* – ✅ Pass  
 - **(Mar 2023)** SQL Developer (SQLD) – *KData* – ✅ Pass  
